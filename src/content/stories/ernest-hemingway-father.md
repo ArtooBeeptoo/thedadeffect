@@ -1,9 +1,11 @@
 ---
 title: "Ernest Hemingway: When Machismo Becomes a Cage"
-categories: ["cautionary-tales"]
 era: "20th century"
 description: "The writer who defined American masculinity left a legacy of broken sons."
 pubDate: 2026-04-08
+categories: ["Cautionary Tales"]
+subject: "Ernest Hemingway"
+lifespan: "1899–1961"
 ---
 
 Ernest Hemingway built one of the most durable masculine brands in modern history.

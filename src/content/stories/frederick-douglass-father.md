@@ -2,7 +2,9 @@
 title: "Frederick Douglass: The Father Who Taught His Children to Read in Secret"
 description: "A man who learned to read in defiance of slavery made sure his children would never know that darkness—but couldn't shield them from the world that created it."
 pubDate: 2026-03-04T10:00:00
-categories: ["stories"]
+categories: ["Historical Heroes"]
+subject: "Frederick Douglass"
+lifespan: "1818–1895"
 tags: ["historical-dads", "civil-war", "education", "civil-rights"]
 draft: false
 ---

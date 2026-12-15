@@ -13,6 +13,10 @@ const stories = defineCollection({
     categories: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
     series: z.string().optional(),
+    // Who the story is about and when he lived ("1932–2003", "551–479 BC", "b. 1961").
+    // Drives the Almanac list on the homepage and the share image.
+    subject: z.string().optional(),
+    lifespan: z.string().optional(),
     heroImage: z.string().optional(),
     heroAlt: z.string().optional(),
     draft: z.boolean().default(false),

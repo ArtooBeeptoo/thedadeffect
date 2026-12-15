@@ -3,7 +3,9 @@ title: "Desmond Doss: The Father Who Never Raised a Weapon"
 seoTitle: "Did Desmond Doss Hit His Brother With a Brick? What Happened"
 description: "Yes — and it changed everything. The childhood moment that made Desmond Doss vow never to hold a weapon, and the father whose own violence set it in motion."
 pubDate: 2026-03-25T10:00:00
-categories: ["stories"]
+categories: ["Historical Heroes"]
+subject: "Desmond Doss"
+lifespan: "1919–2006"
 tags: ["historical-dads", "wwii", "conviction", "faith"]
 draft: false
 ---

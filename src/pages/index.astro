@@ -1,55 +1,53 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
+import { entrySlug, rowTitle } from '../lib/slug';
+
+// The Almanac homepage (Joe picked direction A, 2026-12-14): one featured story,
+// then every other father with his years. The orange years are the site's signature.
+// Featured = the story with the most Search Console impressions in the last pull.
+const FEATURED = 'johnny-cash-father';
+const LIST_COUNT = 10;
 
 const stories = (await getCollection('stories'))
-  .filter(story => !story.data.draft)
+  .filter((s) => !s.data.draft)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const featured = stories.find((s) => entrySlug(s.id) === FEATURED) ?? stories[0];
+const rest = stories.filter((s) => s !== featured);
+const shown = rest.slice(0, LIST_COUNT);
+const f = featured.data;
 ---
 
-<BaseLayout title="The Dad Effect">
+<BaseLayout title="The Dad Effect" description="Stories of fathers who shaped history, and the ones shaping tomorrow. Who they were, what they got right, and what it cost their kids when they got it wrong.">
   <div class="container">
-    <section class="hero">
-      <h1>The Dad Effect</h1>
-      <p class="tagline">Every father leaves a mark. Some echo for generations.</p>
-      <p class="hero-desc">
-        Stories of dads who changed the world — and the everyday heroes who change
-        diapers at 3 AM. History, heart, and the occasional hard truth about what
-        it means to be a father.
-      </p>
-      <div class="hero-cta">
-        <a href="/stories/" class="btn btn-primary">Read Stories</a>
-        <a href="/guides/" class="btn btn-secondary">Dad Guides</a>
-        <a href="https://x.com/DadEffect" class="btn btn-secondary" target="_blank">
-          Follow @DadEffect
-        </a>
-      </div>
+    <section class="featured" aria-labelledby="featured-title">
+      <p class="kicker">Featured story</p>
+      {f.lifespan && <p class="big-years">{f.lifespan}</p>}
+      <h1 id="featured-title" class="featured-title">
+        <a href={`/stories/${entrySlug(featured.id)}/`}>{f.title}</a>
+      </h1>
+      <p class="deck">{f.description}</p>
+      <a class="btn btn-primary" href={`/stories/${entrySlug(featured.id)}/`}>Read his story</a>
     </section>
 
-    <section class="latest-stories">
-      <h2 class="section-label">Latest Stories</h2>
-      <div class="story-grid">
-        {stories.slice(0, 6).map((story) => (
-          <article class="story-card">
-            <a href={`/stories/${story.id}/`}>
-              <div class="story-meta">
-                <time datetime={story.data.pubDate.toISOString()}>
-                  {story.data.pubDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
-                </time>
-                {story.data.categories[0] && (
-                  <span class="category">{story.data.categories[0]}</span>
-                )}
-              </div>
-              <h3>{story.data.title}</h3>
-              <p>{story.data.description}</p>
+    <section class="almanac-section" aria-labelledby="more-title">
+      <h2 id="more-title" class="section-title">More fathers</h2>
+      <ul class="almanac">
+        {shown.map((s) => (
+          <li>
+            <a href={`/stories/${entrySlug(s.id)}/`}>
+              <span class="yr">{s.data.lifespan ?? ''}</span>
+              <span class="who">
+                {s.data.subject && <b>{s.data.subject}</b>}
+                <span>{rowTitle(s.data.title, s.data.subject)}</span>
+              </span>
             </a>
-          </article>
+          </li>
         ))}
-      </div>
-      {stories.length > 6 && (
-        <div class="view-all">
-          <a href="/stories/" class="btn btn-secondary">View All Stories →</a>
-        </div>
+      </ul>
+      {rest.length > LIST_COUNT && (
+        <p class="view-all"><a class="btn btn-secondary" href="/stories/">All {stories.length} stories</a></p>
       )}
     </section>
   </div>

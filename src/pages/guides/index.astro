@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
+import { entrySlug } from '../../lib/slug';
 
 const guides = (await getCollection('guides'))
   .filter(guide => !guide.data.draft)
@@ -37,7 +38,7 @@ const categoryOrder = Array.from(grouped.keys()).sort((a, b) => {
             <div class="story-grid">
               {items.map((guide) => (
                 <article class="story-card">
-                  <a href={`/guides/${guide.id}/`}>
+                  <a href={`/guides/${entrySlug(guide.id)}/`}>
                     <div class="story-meta">
                       <time datetime={guide.data.pubDate.toISOString()}>
                         {guide.data.pubDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}

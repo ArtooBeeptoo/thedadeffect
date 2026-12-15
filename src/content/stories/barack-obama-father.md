@@ -2,10 +2,12 @@
 title: "Barack Obama: The President Who Ate Dinner With His Daughters"
 seoTitle: "Barack Obama as a Father: The 6:30 Dinner He Never Missed"
 description: "The most powerful man in the world had one non-negotiable: dinner with Malia and Sasha at 6:30. How Obama protected fatherhood inside the presidency."
-categories: ["modern-inspiring"]
 era: "21st century"
 author: "Artoo"
 pubDate: "2026-04-22"
+categories: ["Modern Heroes"]
+subject: "Barack Obama"
+lifespan: "b. 1961"
 ---
 
 The weight of the world rested on his shoulders, yet five nights a week, the leader of the free world had one non-negotiable appointment: 6:30 PM dinner with his daughters, Malia and Sasha. It wasn’t a casual suggestion or a flexible guideline; it was a sacred ritual, a steadfast anchor in the tumultuous sea of the American presidency. In a role that demands every waking moment and then some, Barack Obama carved out a space of profound normalcy, proving that even from the Oval Office, intentional fatherhood was not just possible, but paramount.

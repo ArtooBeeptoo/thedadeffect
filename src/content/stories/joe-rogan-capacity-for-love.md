@@ -2,7 +2,9 @@
 title: "Joe Rogan on the Greatest Human Privilege"
 description: "Russell Crowe asks the question every dad eventually faces. Rogan's answer captures something we all feel but struggle to say."
 pubDate: 2026-03-16T08:00:00
-categories: ["stories"]
+categories: ["Modern Heroes"]
+subject: "Joe Rogan"
+lifespan: "b. 1967"
 tags: ["modern-dads", "podcasts", "fatherhood-reflections"]
 draft: false
 ---

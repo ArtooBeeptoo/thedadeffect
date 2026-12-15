@@ -2,6 +2,9 @@
 title: "The Father Who Made a President by Failing in Public"
 description: "Sam Ealy Johnson Jr. was the most honest politician in Texas. Then he lost everything — and his son Lyndon watched."
 pubDate: 2026-02-07
+categories: ["Historical Heroes"]
+subject: "Sam Ealy Johnson Jr."
+lifespan: "1877–1937"
 category: "Lessons Learned"
 featured: true
 ---

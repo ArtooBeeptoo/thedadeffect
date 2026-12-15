@@ -4,9 +4,11 @@ import '../styles/global.css';
 interface Props {
   title: string;
   description?: string;
+  /** Share image path under /public, e.g. /og/johnny-cash-father.png */
+  image?: string;
 }
 
-const { title, description = 'Stories of fathers who shaped history — and the ones shaping tomorrow.' } = Astro.props;
+const { title, description = 'Stories of fathers who shaped history, and the ones shaping tomorrow.', image = '/og/default.png' } = Astro.props;
 const siteTitle = 'The Dad Effect';
 const pageTitle = title === siteTitle ? title : `${title} | ${siteTitle}`;
 
@@ -14,6 +16,14 @@ const pageTitle = title === siteTitle ? title : `${title} | ${siteTitle}`;
 // "Duplicate without user-selected canonical" and drops the page from the index.
 const SITE = 'https://thedadeffect.com';
 const canonicalURL = new URL(Astro.url.pathname, SITE).href;
+const imageURL = new URL(image, SITE).href;
+
+const path = Astro.url.pathname;
+const navItems = [
+  { href: '/stories/', label: 'Stories' },
+  { href: '/shop/', label: 'Shop' },
+  { href: '/about/', label: 'About' },
+];
 ---
 
 <!DOCTYPE html>
@@ -21,6 +31,7 @@ const canonicalURL = new URL(Astro.url.pathname, SITE).href;
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
   <title>{pageTitle}</title>
   <meta name="description" content={description} />
   <meta name="author" content="TheDadEffect" />
@@ -28,8 +39,12 @@ const canonicalURL = new URL(Astro.url.pathname, SITE).href;
   <meta property="og:description" content={description} />
   <meta property="og:type" content="website" />
   <meta property="og:url" content={canonicalURL} />
+  <meta property="og:image" content={imageURL} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@DadEffect" />
+  <meta name="twitter:image" content={imageURL} />
   <link rel="canonical" href={canonicalURL} />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="sitemap" href="/sitemap-index.xml" />
@@ -39,7 +54,7 @@ const canonicalURL = new URL(Astro.url.pathname, SITE).href;
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "The Dad Effect",
-    "description": "Stories of fathers who shaped history — and the ones shaping tomorrow.",
+    "description": "Stories of fathers who shaped history, and the ones shaping tomorrow.",
     "url": SITE,
     "publisher": {
       "@type": "Organization",
@@ -50,28 +65,34 @@ const canonicalURL = new URL(Astro.url.pathname, SITE).href;
   })} />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container">
-      <a href="/" class="site-logo">The Dad Effect</a>
-      <nav class="site-nav">
-        <a href="/stories/">Stories</a>
-        <a href="/guides/">Guides</a>
-        <a href="/books/">Books</a>
-        <a href="/required-listening/">Required Listening</a>
-        <a href="/shop/">Dad Swag</a>
-        <a href="/about/">About</a>
+      <a href="/" class="wordmark" aria-label="The Dad Effect, home">
+        <span class="wm-small">THE</span><span class="wm-big">DAD</span><span class="wm-small">EFFECT</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        {navItems.map((n) => (
+          <a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>
+        ))}
       </nav>
     </div>
   </header>
-  <main>
+  <main id="main">
     <slot />
   </main>
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; {new Date().getFullYear()} The Dad Effect. Every father leaves a mark.</p>
-      <div class="social-links">
+      <nav class="footer-nav" aria-label="More">
+        <a href="/stories/">Stories</a>
+        <a href="/guides/">Guides</a>
+        <a href="/books/">Books</a>
+        <a href="/required-listening/">Required Listening</a>
+        <a href="/shop/">Shop</a>
+        <a href="/about/">About</a>
         <a href="https://x.com/DadEffect" target="_blank" rel="noopener">𝕏 @DadEffect</a>
-      </div>
+      </nav>
+      <p>&copy; {new Date().getFullYear()} The Dad Effect. Every father leaves a mark.</p>
     </div>
   </footer>
 </body>

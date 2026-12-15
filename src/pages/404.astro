@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+// Cloudflare Pages serves this file with a real 404 status for any unmatched path.
+// Before it existed, every bad URL returned 200 with the homepage shell, which is a
+// soft 404: crawlers happily index paths that do not exist.
+---
+
+<BaseLayout title="Page Not Found" description="That page is not here.">
+  <div class="container">
+    <section class="prose">
+      <h1>That page is not here</h1>
+
+      <p>
+        The link is wrong, or the page moved. Either way, nothing is on the other side of it.
+      </p>
+
+      <div class="hero-cta">
+        <a href="/stories/" class="btn btn-primary">Read Stories</a>
+        <a href="/guides/" class="btn btn-secondary">Dad Guides</a>
+        <a href="/" class="btn btn-secondary">Home</a>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

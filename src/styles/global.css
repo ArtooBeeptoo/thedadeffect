@@ -59,15 +59,17 @@ main { flex: 1; }
   letter-spacing: -0.5px;
 }
 .site-logo:hover { color: var(--accent); }
+.site-nav { display: flex; gap: 0.25rem; }
 .site-nav a {
-  margin-left: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.75rem;
   color: var(--text-muted);
-  font-size: 0.9rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  font-size: 0.95rem;
+  font-weight: 600;
 }
-.site-nav a:hover, .site-nav a.active { color: var(--accent); }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--accent); }
 
 /* === Hero === */
 .hero {
@@ -81,10 +83,7 @@ main { flex: 1; }
   font-weight: 900;
   letter-spacing: -1.5px;
   margin-bottom: 0.75rem;
-  background: linear-gradient(135deg, var(--accent), #e8a87c);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--accent);
 }
 .tagline {
   font-size: 1.3rem;
@@ -121,8 +120,6 @@ main { flex: 1; }
   font-size: 0.85rem;
   margin-bottom: 2rem;
   color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 1px;
 }
 .story-grid {
   display: grid;
@@ -157,7 +154,6 @@ main { flex: 1; }
   border-radius: 4px;
   font-size: 0.75rem;
   font-weight: 600;
-  text-transform: uppercase;
 }
 .view-all { text-align: center; margin-top: 2.5rem; }
 
@@ -270,5 +266,68 @@ main { flex: 1; }
   .tagline { font-size: 1.1rem; }
   .story-header h1 { font-size: 1.8rem; }
   .story-grid { grid-template-columns: 1fr; }
-  .site-nav a { margin-left: 1rem; font-size: 0.8rem; }
+  .site-nav a { padding: 0 0.55rem; font-size: 0.95rem; }
+}
+
+/* === Almanac redesign (Dec 2026) === */
+.skip-link {
+  position: absolute; left: 0.75rem; top: -4rem; z-index: 200;
+  background: var(--accent); color: var(--bg); padding: 0.6rem 1rem; border-radius: 8px; font-weight: 700;
+}
+.skip-link:focus { top: 0.75rem; color: var(--bg); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+.site-header { padding: 0.6rem 0; }
+.wordmark {
+  display: inline-flex; flex-direction: column; align-items: center;
+  color: var(--text); font-weight: 900; line-height: 0.86; min-height: 44px; justify-content: center;
+}
+.wordmark:hover { color: var(--accent); }
+.wm-small { font-size: 0.66rem; letter-spacing: 0.12em; }
+.wm-big { font-size: 1.45rem; letter-spacing: 0.01em; }
+
+.btn { min-height: 44px; display: inline-flex; align-items: center; }
+
+.featured { padding: 3rem 0 2.5rem; border-bottom: 1px solid var(--border); }
+.kicker { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0.4rem; }
+.big-years {
+  font-size: 3.5rem; font-weight: 800; line-height: 1; letter-spacing: -1px;
+  color: var(--accent); font-variant-numeric: tabular-nums;
+}
+.featured-title { font-size: 2.1rem; font-weight: 800; line-height: 1.18; margin: 0.9rem 0 0.7rem; max-width: 22ch; }
+.featured-title a { color: var(--text); }
+.featured-title a:hover { color: var(--accent); }
+.deck { font-family: var(--font-serif); font-size: 1.15rem; line-height: 1.6; color: #c9d1d9; max-width: 60ch; margin-bottom: 1.25rem; }
+
+.almanac-section { padding: 2.25rem 0 1rem; }
+.section-title { font-size: 1.3rem; font-weight: 800; margin-bottom: 0.75rem; }
+.almanac { list-style: none; }
+.almanac a {
+  display: grid; grid-template-columns: 8.5rem 1fr; gap: 1.25rem;
+  padding: 0.9rem 0; border-top: 1px solid var(--border); color: #c9d1d9; min-height: 44px;
+}
+.almanac a:hover b, .almanac a:hover span span { color: var(--accent); }
+.almanac .yr { color: var(--accent); font-weight: 700; font-size: 0.9rem; font-variant-numeric: tabular-nums; padding-top: 0.15rem; }
+.almanac .who { display: flex; flex-direction: column; line-height: 1.4; }
+.almanac .who b { color: var(--text); font-size: 1.05rem; }
+.list-page { padding: 3rem 0 1rem; }
+.list-page h1 { font-size: 2.2rem; font-weight: 800; }
+.list-intro { color: var(--text-muted); margin: 0.25rem 0 1.5rem; }
+
+.story-years { color: var(--accent); font-weight: 800; font-size: 1.6rem; font-variant-numeric: tabular-nums; margin-top: 0.75rem; }
+.story-header .story-meta { flex-wrap: wrap; }
+
+.footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 0.25rem; margin-bottom: 0.75rem; }
+.footer-nav a { color: var(--text-muted); display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.6rem; }
+.footer-nav a:hover { color: var(--accent); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .story-card:hover { transform: none; }
+}
+
+@media (max-width: 600px) {
+  .big-years { font-size: 2.75rem; }
+  .featured-title { font-size: 1.6rem; }
+  .almanac a { grid-template-columns: 6.25rem 1fr; gap: 0.75rem; }
 }

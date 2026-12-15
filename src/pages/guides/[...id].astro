@@ -1,13 +1,12 @@
 ---
 import { getCollection, render } from 'astro:content';
 import GuideLayout from '../../layouts/GuideLayout.astro';
+import { entrySlug } from '../../lib/slug';
 
 export async function getStaticPaths() {
   const guides = await getCollection('guides');
   return guides.map((guide) => ({
-    // Astro 5's entry id retains the .md extension, which was emitting
-    // /guides/slug.md/ — a duplicate of /guides/slug/. Strip it.
-    params: { id: guide.id.replace(/\.md$/, '') },
+    params: { id: entrySlug(guide.id) },
     props: { guide },
   }));
 }

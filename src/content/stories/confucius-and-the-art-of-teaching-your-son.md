@@ -3,6 +3,8 @@ title: "Confucius and the Art of Teaching Your Son"
 description: "The most influential teacher in history had a son who lived in his shadow — and Confucius taught him no differently than any other student."
 pubDate: 2026-02-04
 categories: ["Historical Heroes"]
+subject: "Confucius"
+lifespan: "551–479 BC"
 tags: ["fatherhood", "DadEffect", "WednesdayWisdom", "Confucius", "FatherhoodLessons"]
 draft: false
 ---

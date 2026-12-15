@@ -3,6 +3,8 @@ title: "Don't Give Up. I Love You."
 description: "On November 22, 2025 — one day before his 48th birthday — Navy Master-at-Arms Jeffrey Diaz swam into the ocean to save his drowning son. His last words became the most powerful lesson he ever taught."
 pubDate: 2026-02-02T17:30:00
 categories: ["Modern Heroes"]
+subject: "Jeffrey Diaz"
+lifespan: "1977–2025"
 tags: ["fatherhood", "HeroDadMonday", "JeffreyDiaz", "FatherhoodSacrifice", "DadStories"]
 draft: false
 ---

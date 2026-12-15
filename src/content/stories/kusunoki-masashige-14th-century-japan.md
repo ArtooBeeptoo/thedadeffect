@@ -3,6 +3,8 @@ title: "The Samurai Who Taught His Son to Live"
 description: "In 1336, warrior Kusunoki Masashige knelt before his 10-year-old son and delivered a final lesson — not about fighting, but about survival, duty, and what it means to carry on."
 pubDate: 2026-02-02T16:00:00
 categories: ["Historical Heroes"]
+subject: "Kusunoki Masashige"
+lifespan: "c. 1294–1336"
 tags: ["fatherhood", "HeroDadMonday", "SamuraiWisdom", "DadStories", "HistoricalDads", "KusunokiMasashige"]
 draft: false
 ---

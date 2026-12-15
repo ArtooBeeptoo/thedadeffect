@@ -1,13 +1,15 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import type { CollectionEntry } from 'astro:content';
+import { entrySlug } from '../lib/slug';
 
 interface Props {
   story: CollectionEntry<'stories'>;
 }
 
 const { story } = Astro.props;
-const { title, seoTitle, description, pubDate, categories, tags } = story.data;
+const { title, seoTitle, description, pubDate, updatedDate, categories, tags, lifespan } = story.data;
+const slug = entrySlug(story.id);
 // searchTitle feeds <title>/og/schema; the visible <h1> below still uses `title`.
 const searchTitle = seoTitle ?? title;
 
@@ -27,7 +29,8 @@ const articleSchema = {
   "headline": searchTitle,
   "description": description,
   "datePublished": pubDate.toISOString(),
-  "dateModified": pubDate.toISOString(),
+  "dateModified": (updatedDate ?? pubDate).toISOString(),
+  "image": `${SITE}/og/${slug}.png`,
   "author": { "@type": "Organization", "name": "The Dad Effect", "url": SITE },
   "publisher": {
     "@type": "Organization",
@@ -52,7 +55,7 @@ const breadcrumbSchema = {
 };
 ---
 
-<BaseLayout title={searchTitle} description={description}>
+<BaseLayout title={searchTitle} description={description} image={`/og/${slug}.png`}>
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   <div class="container">
@@ -66,7 +69,11 @@ const breadcrumbSchema = {
             <span class="category">{cat}</span>
           ))}
           <span class="reading-time">{readingTime(story.body || '')} min read</span>
+          {updatedDate && (
+            <span>Updated <time datetime={updatedDate.toISOString()}>{updatedDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time></span>
+          )}
         </div>
+        {lifespan && <p class="story-years">{lifespan}</p>}
         <h1>{title}</h1>
         {description && <p class="subtitle">{description}</p>}
       </header>
@@ -84,8 +91,9 @@ const breadcrumbSchema = {
         <div class="share-story">
           <p>Know a dad who needs to hear this? Share it.</p>
           <a
-            href={`https://x.com/intent/tweet?text=${encodeURIComponent(title)}&url=${encodeURIComponent(Astro.url.href)}&via=DadEffect`}
+            href={`https://x.com/intent/tweet?text=${encodeURIComponent(title)}&url=${encodeURIComponent(canonicalURL)}&via=DadEffect`}
             target="_blank"
+            rel="noopener"
             class="btn btn-secondary"
           >
             Share on 𝕏

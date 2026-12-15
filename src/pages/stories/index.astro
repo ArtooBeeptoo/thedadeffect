@@ -1,37 +1,33 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
+import { entrySlug, bornYear, rowTitle } from '../../lib/slug';
 
+// The full Almanac: every story in order of when the father was born, oldest first.
 const stories = (await getCollection('stories'))
-  .filter(story => !story.data.draft)
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+  .filter((story) => !story.data.draft)
+  .sort((a, b) => bornYear(a.data.lifespan) - bornYear(b.data.lifespan)
+    || b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 
-<BaseLayout title="Stories" description="Every father leaves a mark. These are the stories worth remembering.">
+<BaseLayout title="Stories" description="Fathers from 551 BC to today, in the order they lived. Who they were, what they got right, and what it cost their kids when they got it wrong.">
   <div class="container">
     <section class="list-page">
-      <h1>All Stories</h1>
-      <p style="color: var(--text-muted); margin-bottom: 2rem;">
-        History's greatest fathers, everyday heroes, and the moments that defined what it means to be a dad.
-      </p>
-      <div class="story-grid">
-        {stories.map((story) => (
-          <article class="story-card">
-            <a href={`/stories/${story.id}/`}>
-              <div class="story-meta">
-                <time datetime={story.data.pubDate.toISOString()}>
-                  {story.data.pubDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
-                </time>
-                {story.data.categories[0] && (
-                  <span class="category">{story.data.categories[0]}</span>
-                )}
-              </div>
-              <h3>{story.data.title}</h3>
-              <p>{story.data.description}</p>
+      <h1>Stories</h1>
+      <p class="list-intro">Fathers from history and from today, in the order they lived.</p>
+      <ul class="almanac">
+        {stories.map((s) => (
+          <li>
+            <a href={`/stories/${entrySlug(s.id)}/`}>
+              <span class="yr">{s.data.lifespan ?? ''}</span>
+              <span class="who">
+                {s.data.subject && <b>{s.data.subject}</b>}
+                <span>{rowTitle(s.data.title, s.data.subject)}</span>
+              </span>
             </a>
-          </article>
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
   </div>
 </BaseLayout>

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
+import { entrySlug } from '../../lib/slug';
 
 // Get all guides with "Required Listening" category
 const posts = (await getCollection('guides'))
@@ -20,7 +21,7 @@ const posts = (await getCollection('guides'))
         <div class="story-grid">
           {posts.map((post) => (
             <article class="story-card">
-              <a href={`/guides/${post.id}/`}>
+              <a href={`/guides/${entrySlug(post.id)}/`}>
                 <div class="story-meta">
                   <time datetime={post.data.pubDate.toISOString()}>
                     {post.data.pubDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}

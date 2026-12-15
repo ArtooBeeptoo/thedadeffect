@@ -4,6 +4,8 @@ seoTitle: "Miyamoto Musashi's Children: The Samurai Who Adopted Sons"
 description: "Japan's greatest swordsman never married — but he chose fatherhood anyway. The adopted sons of Miyamoto Musashi, and what he passed to them."
 pubDate: 2026-02-03T17:09:00
 categories: ["Historical Heroes"]
+subject: "Miyamoto Musashi"
+lifespan: "c. 1584–1645"
 tags: ["fatherhood", "TuesdayTruth", "DadStories", "MiyamotoMusashi", "Adoption", "FatherhoodByChoice", "Samurai"]
 draft: false
 ---

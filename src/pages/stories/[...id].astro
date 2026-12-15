@@ -1,13 +1,12 @@
 ---
 import { getCollection, render } from 'astro:content';
 import StoryLayout from '../../layouts/StoryLayout.astro';
+import { entrySlug } from '../../lib/slug';
 
 export async function getStaticPaths() {
   const stories = await getCollection('stories');
   return stories.map((story) => ({
-    // Astro 5's entry id retains the .md extension, which was emitting
-    // /stories/slug.md/ — a duplicate of /stories/slug/. Strip it.
-    params: { id: story.id.replace(/\.md$/, '') },
+    params: { id: entrySlug(story.id) },
     props: { story },
   }));
 }

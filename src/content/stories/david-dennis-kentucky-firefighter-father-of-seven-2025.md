@@ -3,6 +3,8 @@ title: "David Dennis, Kentucky Firefighter & Father of Seven (2025)"
 description: "A Kentucky firefighter who runs into burning buildings for strangers, then comes home to wrangle seven kids — and it was his daughter's essay that crowned him Father of the Year."
 pubDate: 2026-02-02
 categories: ["Modern Heroes"]
+subject: "David Dennis"
+lifespan: "2025"
 tags: ["fatherhood", "HeroDadMonday", "DadEffect", "FirefighterDad", "FatherOfTheYear", "DadStories", "RealHeroes"]
 draft: false
 ---

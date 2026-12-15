@@ -3,7 +3,9 @@ title: "Marcus Aurelius: The Philosopher-Emperor Who Wrote Letters to His Sons"
 seoTitle: "How Many Children Did Marcus Aurelius Have? 13, With Sources"
 description: "Marcus Aurelius fathered thirteen children and buried most of them. The sourced record of who they were, which survived, and the son — Commodus — who undid everything."
 pubDate: 2026-03-11T10:00:00
-categories: ["stories"]
+categories: ["Historical Heroes"]
+subject: "Marcus Aurelius"
+lifespan: "121–180"
 tags: ["historical-dads", "ancient-rome", "philosophy", "stoicism"]
 draft: false
 ---

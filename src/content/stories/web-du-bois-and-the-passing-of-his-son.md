@@ -4,6 +4,8 @@ seoTitle: "W.E.B. Du Bois' Son Burghardt: How He Died, and Why"
 description: "Burghardt Du Bois, Jr. died at 18 months in segregated Atlanta, turned away from care. The death that shaped his father's grief — and his fury."
 pubDate: 2026-02-04
 categories: ["Historical Heroes"]
+subject: "W.E.B. Du Bois"
+lifespan: "1868–1963"
 tags: ["fatherhood", "DadEffect", "FatherhoodStories", "WEBDuBois", "GriefAndGrowth"]
 draft: false
 ---

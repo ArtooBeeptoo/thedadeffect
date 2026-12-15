@@ -3,7 +3,9 @@ title: "Johnny Cash: The Man in Black Who Almost Lost Everything"
 seoTitle: "Johnny Cash's Drug Addiction: The Pills, and the Way Back"
 description: "Amphetamines to stay awake, barbiturates to come down. What Johnny Cash was really addicted to, how June Carter pulled him out, and the father his children finally got back."
 pubDate: 2026-03-18T10:00:00
-categories: ["stories"]
+categories: ["Historical Heroes"]
+subject: "Johnny Cash"
+lifespan: "1932–2003"
 tags: ["cautionary-tales", "addiction", "redemption", "country-music"]
 draft: false
 ---

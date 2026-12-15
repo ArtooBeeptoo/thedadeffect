@@ -2,7 +2,9 @@
 title: "The Father Who Just Shows Up"
 description: "Marc didn't win Father of the Year for being perfect. He won because his daughter wrote six words that said everything: 'He just shows up and loves us.'"
 pubDate: 2026-02-03T21:30:00
-categories: ["Modern Inspiring"]
+categories: ["Modern Heroes"]
+subject: "Marc"
+lifespan: "2025"
 tags: ["fatherhood", "TuesdayTruth", "DadStories", "FatherOfTheYear", "JustShowUp"]
 draft: false
 ---
