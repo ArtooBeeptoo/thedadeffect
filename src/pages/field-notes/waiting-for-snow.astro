@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import pages from '../../data/waiting-for-snow.json';
+// Field note: Joe's picture book for his boys, from photos of our garage gear (Nov 2026).
+---
+
+<BaseLayout title="Waiting for Snow" description="A picture book from our garage: the coolers, the packs, the boot bags, the skis, and the two oldest boots, waiting for snow.">
+  <div class="container">
+    <article class="field-note">
+      <p class="kicker">Field note · Colorado</p>
+      <h1>Waiting for Snow</h1>
+      <p class="deck">A picture book I made for my boys from the gear in our garage.</p>
+      {pages.map((p, i) => (
+        <section class="fn-page">
+          <img src={p.img} width={p.w} height={p.h} loading={i === 0 ? 'eager' : 'lazy'}
+               alt={i === 0 ? 'Watercolor of a garage at night: skis, packs, coolers and boots waiting for winter' : `Waiting for Snow, page ${i}`} />
+          {p.stanzas.map((st) => (
+            <p class="verse">{st.map((ln, j) => (<>{ln}{j < st.length - 1 && <br />}</>))}</p>
+          ))}
+        </section>
+      ))}
+    </article>
+  </div>
+</BaseLayout>

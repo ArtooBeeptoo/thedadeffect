@@ -21,6 +21,7 @@ const imageURL = new URL(image, SITE).href;
 const path = Astro.url.pathname;
 const navItems = [
   { href: '/stories/', label: 'Stories' },
+  { href: '/field-notes/', label: 'Field notes' },
   { href: '/shop/', label: 'Shop' },
   { href: '/about/', label: 'About' },
 ];
@@ -85,6 +86,7 @@ const navItems = [
     <div class="container">
       <nav class="footer-nav" aria-label="More">
         <a href="/stories/">Stories</a>
+        <a href="/field-notes/">Field notes</a>
         <a href="/guides/">Guides</a>
         <a href="/books/">Books</a>
         <a href="/required-listening/">Required Listening</a>
