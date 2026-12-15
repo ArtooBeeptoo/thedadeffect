@@ -338,3 +338,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .fn-page { margin: 2.25rem 0; }
 .fn-page img { width: 100%; height: auto; border-radius: 10px; display: block; }
 .verse { font-family: var(--font-serif); font-size: 1.15rem; line-height: 1.7; margin: 1.1rem 0 0; color: #d7dde3; }
+
+.site-nav a { white-space: nowrap; }
+@media (max-width: 400px) {
+  .site-nav { gap: 0; }
+  .site-nav a { padding: 0 0.45rem; font-size: 0.9rem; }
+}
