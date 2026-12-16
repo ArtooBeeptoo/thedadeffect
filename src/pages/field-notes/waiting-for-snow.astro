@@ -10,6 +10,7 @@ import pages from '../../data/waiting-for-snow.json';
       <p class="kicker">Field note · Colorado</p>
       <h1>Waiting for Snow</h1>
       <p class="deck">A picture book I made for my boys from the gear in our garage.</p>
+      <p class="kicker">Illustrations made with AI from photos of our garage.</p>
       {pages.map((p, i) => (
         <section class="fn-page">
           <img src={p.img} width={p.w} height={p.h} loading={i === 0 ? 'eager' : 'lazy'}
