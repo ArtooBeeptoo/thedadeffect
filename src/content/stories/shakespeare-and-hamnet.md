@@ -14,11 +14,15 @@ Stratford-upon-Avon, England. 1600.
 
 A parish clerk at Holy Trinity Church sat copying decades of christenings, weddings, and burials from an older book into a replacement volume. When he reached August 1596, his pen set down four words: **"Hamnet filius William Shakspere."** Next to the line stood the burial date, 11 August 1596. Once the work was complete, the vicar and churchwardens signed the copied pages to swear they matched the original.
 
+## What the register says
+
 That single burial entry, held by the Shakespeare Birthplace Trust as **DR243/1, burial register, folio 29r**, is the only death record for William Shakespeare's only son. England had no civil system for recording births or deaths in 1596. Under Thomas Cromwell's injunction of 5 September 1538, parish priests kept books of christenings, weddings, and burials. As Robyn Greenwood of the Shakespeare Birthplace Trust explains, the original sixteenth-century Stratford register is lost, making the 1600 transcription our earliest surviving proof. A later hand marked Hamnet's entry with an "X," recording later curiosity about the playwright's family.
 
 Beside that burial line sits only one other document from the boy's life. On folio 22v of the same Holy Trinity register, an entry for 2 February 1585 records **"Hamnet & Judeth sonne & daughter to William Shakspeare."** The Shakespeare Birthplace Trust calls those two parish lines "the only evidence for Hamnet's short life."
 
 What the death record omits is nearly everything a modern reader looks for: the exact date of death, the cause, any illness, the witnesses, who attended the funeral, and where in the churchyard the boy was laid. The widespread claim that Hamnet died of plague remains unverified. In his documentary commentary for the Folger Shakespeare Library, Robert Bearman notes that the cause of death is unknown and that Stratford's burial rate shows no contemporaneous spike. The Shakespeare Birthplace Trust states plainly that the cause is unknown. Even Hamnet's age at death is an arithmetic inference from the calendar between his February 1585 baptism and his August 1596 burial, placing him at eleven years old.
+
+## A father in London
 
 William Shakespeare's own life was anchored in that church, from his baptism at Holy Trinity on 26 April 1564 (his exact birth date is unknown; 23 April rests on tradition) to the baptisms of his children. His marriage to Anne Hathaway in late November 1582 took place elsewhere; no surviving parish register records the wedding, and the ceremony's location is unknown. Instead, it is documented by a 28 November Worcester marriage bond naming Anne Hathaway of Stratford, following a bishop's register licence the day before that named "Anne Whateley" of Temple Grafton, an unresolved discrepancy Bearman treats as likely clerical error. Their first child, Susanna, was baptised at Holy Trinity on 26 May 1583, six months after the bond, meaning Anne was already pregnant at the time of the marriage. Twenty months later came the twins, Hamnet and Judith. William and Anne had no documented children after them.
 
@@ -27,6 +31,8 @@ By the time Hamnet died, his father lived a split life. The Folger notes that An
 Whether William Shakespeare stood at his son's grave in August 1596 is unknown, and scholars read the gap in opposite directions. Bearman notes that the Lord Chamberlain's Men may have been touring Kent that summer, a possibility rather than a proven fact. Because summer funerals typically took place within two or three days, and news from Stratford could take at least two days to reach London, Bearman concludes that Shakespeare's attendance is "by no means certain." Stephen Greenblatt, in his 2004 essay "The Death of Hamnet and the Making of *Hamlet*," takes the other side, writing that Shakespeare "undoubtedly" returned home. The archive stays silent.
 
 That silence covers everything private. As Greenblatt observes, no letters, diaries, working notes, manuscripts, or elegy for Hamnet survive from Shakespeare's hand. No witness wrote down what happened in the sickroom or how William, Anne, Susanna, and Judith endured the weeks after 11 August 1596. In 1597, the year after the burial, Shakespeare bought New Place, Stratford's second-largest house. The purchase stands in the property record on its own terms; no document ties it to his grief.
+
+## Looking for him in the plays
 
 Because the father left no personal words, readers have spent more than two centuries searching the plays for his voice. The debate began in 1790, when Edmond Malone looked at *King John* and the grief of Constance over her missing boy Arthur:
 
@@ -55,6 +61,8 @@ The plots themselves are concrete on the page. In *The Winter's Tale*, King Leon
 > Arise, and say how thou cam'st here.
 
 Onstage, Shakespeare could hand a father back his son. In Stratford, the parish book held its four words.
+
+## The last entries
 
 In February 1616, Hamnet's twin sister Judith married a vintner named Thomas Quiney. The wedding took place on 10 February during Lent without the expected licence, bringing the couple before the church court alongside separate charges against Quiney over an illicit relationship with Margaret Wheeler.
 
