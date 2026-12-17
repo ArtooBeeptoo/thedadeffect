@@ -5,8 +5,9 @@ import { entrySlug, rowTitle } from '../lib/slug';
 
 // The Almanac homepage (Joe picked direction A, 2026-12-14): one featured story,
 // then every other father with his years. The orange years are the site's signature.
-// Featured = the story with the most Search Console impressions in the last pull.
-const FEATURED = 'johnny-cash-father';
+// Featured = the story with the most AI citations: Desmond Doss, 103 Bing AI citations in the 3 months to
+// Dec 17 2026 and 27% of all citations for "desmond doss father" (Joe 2026-12-17). Was johnny-cash-father.
+const FEATURED = 'desmond-doss-father';
 const LIST_COUNT = 10;
 
 const stories = (await getCollection('stories'))
