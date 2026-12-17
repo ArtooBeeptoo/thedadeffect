@@ -7,8 +7,8 @@ subject: "Joe Rogan"
 lifespan: "b. 1967"
 tags: ["modern-dads", "podcasts", "fatherhood-reflections"]
 draft: false
+updatedDate: 2026-12-16
 ---
-
 Russell Crowe leans forward. The question is simple, but it carries weight.
 
 "You dig being a dad?"
@@ -19,7 +19,7 @@ Joe Rogan doesn't hesitate.
 
 ## The Expansion
 
-There's a moment in fatherhood—maybe it hits you the first time your kid falls asleep on your chest, or the first time they say your name, or the first time you lose your temper and see real fear in their eyes—when you realize you're not the same person anymore.
+There's a moment in fatherhood (maybe it hits you the first time your kid falls asleep on your chest, or the first time they say your name, or the first time you lose your temper and see real fear in their eyes) when you realize you're not the same person anymore.
 
 Rogan puts words to it:
 
@@ -29,19 +29,19 @@ That's the part nobody tells you. It's not just that you love your kids. It's th
 
 ## Not for Everybody
 
-What makes Rogan's answer interesting is the nuance. He's got kids from 28 years old to 14. He's been in the game long enough to see the whole arc—sleepless newborn nights, toddler chaos, teenage eye rolls, and now adult children making their own way.
+What makes Rogan's answer interesting is the nuance. He's got kids from 28 years old to 14. He's been in the game long enough to see the whole arc: sleepless newborn nights, toddler chaos, teenage eye rolls, and now adult children making their own way.
 
 He used to think everyone should have kids. He doesn't anymore.
 
 "It's not for everybody."
 
-That's not judgment. That's earned perspective. Some of the worst dads are men who had kids because they were supposed to, not because they were ready to let fatherhood remake them from the inside out.
+That's earned perspective. Some of the worst dads are men who had kids because they were supposed to, not because they were ready to let fatherhood remake them from the inside out.
 
 ## What the Clip Doesn't Show
 
 In 51 seconds, you get the highlight reel. What you don't see is the years of uncertainty, the moments of feeling completely unqualified, the times when love wasn't enough and you had to figure it out anyway.
 
-But that's the deal. Fatherhood isn't a title you earn and then coast on. It's a verb. A daily practice of showing up, getting it wrong, trying again.
+But that's the deal. Fatherhood is a verb. A daily practice of showing up, getting it wrong, trying again.
 
 And somewhere in all that mess, your capacity for love expands in ways you never expected.
 

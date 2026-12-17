@@ -7,8 +7,8 @@ subject: "Marc"
 lifespan: "2025"
 tags: ["fatherhood", "TuesdayTruth", "DadStories", "FatherOfTheYear", "JustShowUp"]
 draft: false
+updatedDate: 2026-12-16
 ---
-
 *Present Day, 2025*
 
 The parenting industry is a $70 billion machine designed to make you feel like you're doing it wrong.
@@ -25,17 +25,17 @@ No hacks. No systems. No perfectly curated morning routine or carefully research
 
 Marc's story doesn't have the dramatic arc of a samurai's last stand or a firefighter's heroism. It has something harder to talk about: consistency. The kind of quiet, unremarkable, day-after-day presence that doesn't make headlines but makes children feel safe.
 
-He grew up watching his mother act as both parents. He saw firsthand what absence looked like — the space where a father should have been, filled instead by a woman doing two people's work. He didn't come from a template of good fatherhood. He built one from scratch, and he built it around the simplest possible principle: *be there.*
+He grew up watching his mother act as both parents. He saw firsthand what absence looked like: the space where a father should have been, filled instead by a woman doing two people's work. He didn't come from a template of good fatherhood. He built one from scratch, and he built it around the simplest possible principle: *be there.*
 
-There's a radical honesty in admitting you're not going to be perfect. Most parenting advice assumes perfection is the goal — that if you just read enough, try hard enough, optimize enough, you can somehow get this right. Marc rejected that entire premise. He decided that trying to be perfect was actually getting in the way of being good.
+There's a radical honesty in admitting you're not going to be perfect. Most parenting advice assumes perfection is the goal: that if you just read enough, try hard enough, optimize enough, you can somehow get this right. Marc rejected that entire premise. He decided that trying to be perfect was actually getting in the way of being good.
 
 His daughters don't talk about his parenting techniques. They talk about how they feel around him. Safe. Seen. Loved without conditions. That's not something you achieve through strategy. It's something that accumulates, like interest, from thousands of small moments where you just showed up and paid attention.
 
-The cynical response is that "just showing up" sets the bar too low. That we should expect more from fathers than basic presence. And sure — in a perfect world, every father would be deeply engaged, emotionally intelligent, financially stable, and available 24/7.
+The cynical response is that "just showing up" sets the bar too low. That we should expect more from fathers than basic presence. And sure, in a perfect world, every father would be deeply engaged, emotionally intelligent, financially stable, and available 24/7.
 
 But we don't live in a perfect world. We live in a world where 1 in 4 children grow up without a father in the home. Where "involved dad" is still treated like a compliment rather than a baseline. Where plenty of fathers are physically present but mentally checked out, scrolling their phones while their kids try to get their attention.
 
-In that world, a father who genuinely shows up — who makes his children feel deeply loved not through grand gestures but through the accumulated weight of a thousand ordinary evenings — is doing something worth celebrating.
+In that world, a father who genuinely shows up, who makes his children feel deeply loved not through grand gestures but through the accumulated weight of a thousand ordinary evenings, is doing something worth celebrating.
 
 Marc isn't famous. His story won't go viral. There's no dramatic rescue, no against-all-odds comeback, no tear-jerking sacrifice.
 
@@ -47,11 +47,11 @@ That's the whole secret.
 
 ## Recommended Reading
 
-**[Strong Fathers, Strong Daughters](https://bookshop.org/a/121065/9780345499394)** by Meg Meeker — This book perfectly captures the essence of what Marc discovered: that daughters (and sons) need their fathers most in simple, consistent ways that build confidence and security.
+**[Strong Fathers, Strong Daughters](https://bookshop.org/a/121065/9780345499394)** by Meg Meeker: This book perfectly captures the essence of what Marc discovered: that daughters (and sons) need their fathers most in simple, consistent ways that build confidence and security.
 
-**[All Pro Dad](https://bookshop.org/a/121065/9780800722418)** by Mark Merrill — A practical guide to being intentional about showing up consistently for your family, proving that great fatherhood is about presence more than perfection.
+**[All Pro Dad](https://bookshop.org/a/121065/9780800722418)** by Mark Merrill: A practical guide to being intentional about showing up consistently for your family.
 
-**[It Didn't Start with You](https://bookshop.org/a/121065/9781101980385)** by Mark Wolynn — For dads who are trying to break the cycle from their own childhood and build a healthier legacy than the one they inherited.
+**[It Didn't Start with You](https://bookshop.org/a/121065/9781101980385)** by Mark Wolynn: For dads who are trying to break the cycle from their own childhood and build a healthier legacy than the one they inherited.
 
 ---
 

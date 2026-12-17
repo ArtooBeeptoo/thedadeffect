@@ -8,8 +8,8 @@ subject: "William Shakespeare"
 lifespan: "1564–1616"
 tags: ["William Shakespeare", "Hamnet Shakespeare", "Elizabethan England", "Fatherhood", "Grief"]
 draft: false
+updatedDate: 2026-12-16
 ---
-
 Stratford-upon-Avon, England. 1600.
 
 A parish clerk at Holy Trinity Church sat copying decades of christenings, weddings, and burials from an older book into a replacement volume. When he reached August 1596, his pen set down four words: **"Hamnet filius William Shakspere."** Next to the line stood the burial date, 11 August 1596. Once the work was complete, the vicar and churchwardens signed the copied pages to swear they matched the original.
@@ -48,7 +48,7 @@ Nine years later, in 1799, George Chalmers pushed back with a single question: "
 
 The plays Shakespeare wrote right after 1596 complicate any neat account of grief. Greenblatt notes that in the four years following Hamnet's burial, Shakespeare wrote comedies: *The Merry Wives of Windsor*, *Much Ado About Nothing*, and *As You Like It*. Even there, some scholars hear an echo. In a 2000 *Shakespeare Quarterly* essay, "Deaths in the Family: The Loss of a Son and the Rise of Shakespearean Comedy," Richard P. Wheeler argues that Hamnet's death left traces inside the comedies, above all in *Twelfth Night*, where separated twins Viola and Sebastian survive a wreck and find each other again.
 
-Then came *Hamlet*, generally dated around 1599 to 1601. Greenblatt quotes the Holy Trinity burial register and notes a linguistic fact from Stratford: "Hamnet and Hamlet are in fact the same name, entirely interchangeable in Stratford records in the late sixteenth and early seventeenth centuries." Shakespeare's own circle confirms the habit. His Stratford neighbor Hamnet Sadler appeared as a witness to Shakespeare's 1616 will, and inside a bequest in that same document the clerk wrote his name as "Hamlett Sadler." (That record proves the spelling overlap in Stratford; it leaves unproven the popular guess that Sadler stood as godfather or that Hamnet was named for him.)
+Then came *Hamlet*, generally dated around 1599 to 1601. Greenblatt quotes the Holy Trinity burial register and notes a linguistic fact from Stratford: "Hamnet and Hamlet are in fact the same name, entirely interchangeable in Stratford records in the late sixteenth and early seventeenth centuries." Shakespeare's own circle confirms the habit. His Stratford neighbor Hamnet Sadler appeared as a witness to Shakespeare's 1616 will, and inside a bequest in that same document the clerk wrote his name as "Hamlett Sadler." (That record proves the spelling overlap in Stratford; it leaves unproven the popular guess that Sadler was godfather or that Hamnet was named for him.)
 
 Greenblatt suggests that writing the name "Hamlet" across draft after draft may have reopened Shakespeare's grief. He also notes the counterweights: Shakespeare drew on pre-existing Scandinavian and French sources, a likely earlier lost *Hamlet* play, and clear commercial motives. Inside the play itself, the central mourning runs in the opposite direction, from son to murdered father. "The serpent that did sting thy father's life / Now wears his crown," the Ghost tells the prince. Whatever moved inside Shakespeare as he wrote the name stays beyond proof.
 

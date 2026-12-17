@@ -8,15 +8,15 @@ subject: "W.E.B. Du Bois"
 lifespan: "1868–1963"
 tags: ["fatherhood", "DadEffect", "FatherhoodStories", "WEBDuBois", "GriefAndGrowth"]
 draft: false
+updatedDate: 2026-12-16
 ---
-
 *Early 20th Century America*
 
 W.E.B. Du Bois. The name echoes with intellectual power, with the weight of history. A man who helped shape the 20th century. A Harvard PhD, a sociologist, a pan-Africanist, a founder of the NAACP.
 
 But in the winter of 1899, all those titles faded. He was simply a father watching his son die.
 
-William Burghardt Du Bois, Jr. — they called him Burghardt — was born in May of 1897. A bright spot in a world saturated with injustice. His parents, W.E.B. and Nina, doted on him. They lived in Atlanta, where Du Bois was teaching at Atlanta University. A city steeped in the promise and the crushing reality of the New South.
+William Burghardt Du Bois, Jr. (they called him Burghardt) was born in May of 1897. A bright spot in a world saturated with injustice. His parents, W.E.B. and Nina, doted on him. They lived in Atlanta, where Du Bois was teaching at Atlanta University. A city steeped in the promise and the crushing reality of the New South.
 
 But Atlanta in the 1890s was a dangerous place for a Black child. Jim Crow laws choked opportunity. Medical care for Black families was tragically substandard, often nonexistent. Disease ran rampant.
 
@@ -34,9 +34,9 @@ And within those pages, he wrote about Burghardt. Not a detailed eulogy, not a s
 
 Those words, stark and unsettling, have resonated for over a century. "Awful gladness." What kind of father feels gladness at the death of his child?
 
-It wasn't gladness in the conventional sense. It was a recognition, a bitter acceptance. Burghardt was free from the relentless racism that would have defined his life. Free from the indignities, the limitations, the constant threat of violence. Free from a world that would never fully accept him, never see his humanity.
+It was a recognition, a bitter acceptance. Burghardt was free from the relentless racism that would have defined his life. Free from the indignities, the limitations, the constant threat of violence. Free from a world that would never fully accept him, never see his humanity.
 
-Du Bois wasn't celebrating death. He was lamenting the world that made his son's death a form of liberation.
+Du Bois was lamenting the world that made his son's death a form of liberation.
 
 But here's the detail often missed: The original manuscript of *The Souls of Black Folk* contained more about Burghardt. Du Bois wrote extensively about his son's personality, his budding intelligence, his infectious joy. These passages were ultimately cut from the final published version.
 
@@ -48,7 +48,7 @@ The pain of losing a child is a unique and enduring burden. It reshapes a father
 
 ---
 
-*Got a dad story worth telling? We'd love to hear it — find us on [X/Twitter](https://x.com/DadEffect).*
+*Got a dad story worth telling? We'd love to hear it: find us on [X/Twitter](https://x.com/DadEffect).*
 
 ---
 
@@ -58,8 +58,8 @@ The pain of losing a child is a unique and enduring burden. It reshapes a father
 
 ## Recommended Reading
 
-**[The Road](https://bookshop.org/a/121065/9780307387899)** by Cormac McCarthy — There is no greater fear for a father than losing his child. McCarthy's novel captures that primal love with the same devastating power Du Bois brought to "Of the Passing of the First-Born."
+**[The Road](https://bookshop.org/a/121065/9780307387899)** by Cormac McCarthy: There is no greater fear for a father than losing his child. McCarthy's novel captures that primal love with the same devastating power Du Bois brought to "Of the Passing of the First-Born."
 
-**[It Didn't Start with You](https://bookshop.org/a/121065/9781101980385)** by Mark Wolynn — Du Bois carried the grief of losing his son for the rest of his life. Wolynn explores how loss and trauma shape us — and how we can process it without passing it on.
+**[It Didn't Start with You](https://bookshop.org/a/121065/9781101980385)** by Mark Wolynn: Du Bois carried the grief of losing his son for the rest of his life. Wolynn explores how loss and trauma shape us, and how we can process it without passing it on.
 
-**[To Kill a Mockingbird](https://bookshop.org/a/121065/9780060935467)** by Harper Lee — Atticus Finch and Du Bois share something rare: the ability to teach their children about an unjust world while still believing it could be better.
+**[To Kill a Mockingbird](https://bookshop.org/a/121065/9780060935467)** by Harper Lee: Atticus Finch and Du Bois share something rare: the ability to teach their children about an unjust world while still believing it could be better.
